@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indcare Africa - Pressure Gauges</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function toggleProducts(id) {
+            const section = document.getElementById(id);
+            section.classList.toggle("hidden");
+        }
+    </script>
+    <style>
+        .table-responsive {
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800">
+    <header class="bg-white shadow sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-center items-center">
+            <h1 class="text-2xl font-bold">INDCARE AFRICA</h1>
+        </div>
+    </header>
+
+    <section class="bg-blue-50 py-16 text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-4">Precision You Can Trust</h2>
+            <p class="text-lg text-gray-600 mb-6">Industrial & Hydraulic Pressure Gauges for Every Application</p>
+        </div>
+    </section>
+
+    <section id="products" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-semibold text-center mb-10">Our Gauge Categories</h3>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="border p-6 rounded-lg shadow hover:shadow-lg">
+                    <button onclick="toggleProducts('pressureProductsTable')" class="font-semibold text-xl w-full text-left">Pressure Gauges ⬇️</button>
+                    <div id="pressureProductsTable" class="hidden mt-4">
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full bg-white border">
+                                <thead>
+                                    <tr>
+                                        <th class="border px-4 py-2 text-left">Size</th>
+                                        <th class="border px-4 py-2 text-left">Pressure</th>
+                                        <th class="border px-4 py-2 text-left">Connection</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-700">
+                                    <tr><td class="border px-4 py-2">1.5"</td><td class="border px-4 py-2">10 BAR</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">1.5"</td><td class="border px-4 py-2">16 BAR</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">2.1 BAR (150 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">7 BAR (100 PSI)</td><td class="border px-4 py-2">1/4" BSP</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">10 BAR</td><td class="border px-4 py-2">Bottom Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">10 BAR</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">14 BAR</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">21 BAR (300 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">21 BAR</td><td class="border px-4 py-2">Bottom Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">28 BAR</td><td class="border px-4 py-2">Bottom Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">28 BAR (400 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">42 BAR (600 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">2"</td><td class="border px-4 py-2">60 BAR (850 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">2.5"</td><td class="border px-4 py-2">2.5 BAR</td><td class="border px-4 py-2">Bottom Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2.5"</td><td class="border px-4 py-2">28 BAR</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2.5"</td><td class="border px-4 py-2">42 BAR</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2.5"</td><td class="border px-4 py-2">42 BAR</td><td class="border px-4 py-2">Bottom Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">2.5"</td><td class="border px-4 py-2">280 BAR (4000 PSI)</td><td class="border px-4 py-2">Back Conn</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">7 BAR (100 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">10 BAR (150 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">10.8 BAR (150 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">14 BAR (200 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">16 BAR (220 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">21 BAR</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">22 BAR (300 PSI)</td><td class="border px-4 py-2">3/8" BSP</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">28 BAR (400 PSI)</td><td class="border px-4 py-2">3/8" BSP</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">28 BAR</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">42 BAR (600 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">4"</td><td class="border px-4 py-2">100 BAR (1500 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">6"</td><td class="border px-4 py-2">7 BAR (100 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">6"</td><td class="border px-4 py-2">10 BAR (150 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">6"</td><td class="border px-4 py-2">21 BAR (300 PSI)</td><td class="border px-4 py-2">—</td></tr>
+                                    <tr><td class="border px-4 py-2">6"</td><td class="border px-4 py-2">28 BAR (400 PSI)</td><td class="border px-4 py-2">3/8" BSP</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border p-6 rounded-lg shadow hover:shadow-lg">
+                    <button onclick="toggleProducts('hydraulicProductsTable')" class="font-semibold text-xl w-full text-left">
+                        Hydraulic Gauges ⬇️
+                    </button>
+                    <table id="hydraulicProductsTable" class="hidden mt-4 text-sm text-left text-gray-700 border border-gray-300 w-full">
+                        <thead class="bg-gray-100 text-gray-800">
+                            <tr>
+                                <th class="px-4 py-2 border-b">Size</th>
+                                <th class="px-4 py-2 border-b">BAR</th>
+                                <th class="px-4 py-2 border-b">PSI</th>
+                                <th class="px-4 py-2 border-b">Connection</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>210</td><td>3000</td><td>1/4 BSP</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>280</td><td>4000</td><td>—</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>350</td><td>5000</td><td>—</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>420</td><td>6000</td><td>1/4 BSP</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>600</td><td>8500</td><td>1/4 BSP</td></tr>
+                            <tr><td class="px-4 py-2 border-b">4"</td><td>210</td><td>3000</td><td>3/8 BSP</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="border p-6 rounded-lg shadow hover:shadow-lg">
+                    <button onclick="toggleProducts('temperatureProductsTable')" class="font-semibold text-xl w-full text-left">
+                        Temperature Gauges ⬇️
+                    </button>
+                    <table id="temperatureProductsTable" class="hidden mt-4 text-sm text-left text-gray-700 border border-gray-300 w-full">
+                        <thead class="bg-gray-100 text-gray-800">
+                            <tr>
+                                <th class="px-4 py-2 border-b">Size</th>
+                                <th class="px-4 py-2 border-b">Reading</th>
+                                <th class="px-4 py-2 border-b">Configuration</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="px-4 py-2 border-b">4"</td><td>42 BAR</td><td>MS Back Conn</td></tr>
+                            <tr><td class="px-4 py-2 border-b">6"</td><td>150°C</td><td>4x6</td></tr>
+                            <tr><td class="px-4 py-2 border-b">4"</td><td>50°C</td><td>4x4</td></tr>
+                            <tr><td class="px-4 py-2 border-b">12"</td><td>150°C</td><td>4x12</td></tr>
+                            <tr><td class="px-4 py-2 border-b">4"</td><td>300°C</td><td>4x4</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="border p-6 rounded-lg shadow hover:shadow-lg">
+                    <button onclick="toggleProducts('vacuumProductsTable')" class="font-semibold text-xl w-full text-left">
+                        Vacuum Gauges ⬇️
+                    </button>
+                    <table id="vacuumProductsTable" class="hidden mt-4 text-sm text-left text-gray-700 border border-gray-300 w-full">
+                        <thead class="bg-gray-100 text-gray-800">
+                            <tr>
+                                <th class="px-4 py-2 border-b">Size</th>
+                                <th class="px-4 py-2 border-b">Range</th>
+                                <th class="px-4 py-2 border-b">Connection</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td class="px-4 py-2 border-b">2"</td><td>30 to 300 PSI</td><td>Bottom Conn</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>-760 to 0 mmHg</td><td>Bottom Conn</td></tr>
+                            <tr><td class="px-4 py-2 border-b">4"</td><td>30 to 300 PSI</td><td>Bottom Conn</td></tr>
+                            <tr><td class="px-4 py-2 border-b">4"</td><td>-760 to 0 mmHg</td><td>Bottom Conn</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>30 to 300 PSI</td><td>Bottom Conn</td></tr>
+                            <tr><td class="px-4 py-2 border-b">2.5"</td><td>-760 to 0 mmHg</td><td>Bottom Conn</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 bg-blue-600 text-white text-center">
+        <h3 class="text-3xl font-semibold mb-4">Need help choosing a gauge?</h3>
+        <p class="mb-6">Our team is here to guide you with the best solution.</p>
+        <a href="https://wa.me/254711895312" target="_blank" class="bg-white text-blue-600 font-semibold px-6 py-3 rounded-lg hover:bg-gray-100">Contact Us</a>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between">
+            <div>
+                <h4 class="text-lg font-semibold mb-2">Indcare Africa</h4>
+                <p>30 Butere Road, Industrial Area, Nairobi, Kenya</p>
+                <p>+254 777 895 312</p>
+                <p>indcaremkt@gmail.com</p>
+            </div>
+            <div class="mt-6 md:mt-0">
+                <p>&copy; 2025 Indcare Africa. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
